@@ -1,0 +1,17 @@
+{
+  "cover": [
+    {
+      "mask": "1100xx",
+      "size": "4"
+    }
+  ],
+  "cover_mode": "exact",
+  "new_allow_count": "15",
+  "new_rule_count": 5,
+  "old_allow_count": "11",
+  "old_rule_count": 3,
+  "schema": "wl-diff-review/v1",
+  "sha256": "13120981f8f25b163d0541acb088ad0c419e6677f53c77538a8e96f6cb5f9e7c",
+  "unexpected_allow_count": "4",
+  "width": 6
+}

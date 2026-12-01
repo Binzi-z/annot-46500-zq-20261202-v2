@@ -1,0 +1,10 @@
+{
+  "width": 6,
+  "rules": [
+    {"name": "base-allow", "mask": "10xxxx", "action": "allow", "priority": 10},
+    {"name": "deny-tail", "mask": "1011xx", "action": "deny", "priority": 20},
+    {"name": "explicit-block", "deny": "100001", "priority": 20},
+    {"name": "new-open", "mask": "110xxx", "action": "allow", "priority": 10},
+    {"name": "conflict-zone", "mask": "1101xx", "action": "deny", "priority": 10}
+  ]
+}
